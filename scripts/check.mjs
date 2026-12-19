@@ -19,6 +19,7 @@ for(const lang of ['fr','en']){
   const suffix=en?'index-en.html':'';
   const page=fs.readFileSync('dist/'+(suffix||'index.html'),'utf8');
   assert.ok(page.includes(`<html lang="${lang}">`));
+  assert.ok(page.includes(en ? 'Source code and protocols for 16 Edikka experiments' : 'Code source et protocoles des 16 expériences Edikka'));
   assert.equal((page.match(/<h1\b/g)||[]).length,1);
   assert.ok(page.includes(`rel="canonical" href="${base}${suffix}"`));
   for (const [locale,link] of [['fr',''],['en','index-en.html'],['x-default','']]) {

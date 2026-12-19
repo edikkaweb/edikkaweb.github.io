@@ -28,8 +28,8 @@ function render(lang) {
   const lab = library + t('/labo','/lab');
   const path = en ? 'index-en.html' : '';
   const canonical = base + path;
-  const title = t(`${count} expériences web · Résultats et code source | Edikka`, `${count} web experiments · Results and source code | Edikka`);
-  const description = t(`Testez le clavier, un paiement ou une migration SEO. Retrouvez les résultats, la méthode et le code des ${count} expériences du Labo Edikka.`,`Test keyboard access, a payment or an SEO migration. Explore results, methods and source code for all ${count} Edikka web experiments.`);
+  const title = t(`Code source et protocoles des ${count} expériences Edikka`, `Source code and protocols for ${count} Edikka experiments`);
+  const description = t(`Accédez aux dépôts GitHub, aux protocoles et aux relevés des ${count} expériences Edikka. Suivez les étapes pour reproduire un test et comparer les résultats.`,`Find the GitHub repositories, protocols and test records for all ${count} Edikka experiments. Follow the steps to reproduce a test and compare your results.`);
   const label = t('Le laboratoire ouvert','The open lab');
   const strip = groups.map(group=>`<a href="#${group.id}">
       <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24">${icon[group.id]}</svg>
@@ -94,8 +94,8 @@ function render(lang) {
       <div class="hero">
         <div class="intro">
           <p class="kicker">${label}</p>
-          <h1>${t(`${count} expériences web.<br><em>Preuves à l’appui.</em>`,`${count} web experiments.<br><em>See the evidence.</em>`)}</h1>
-          <p>${t('Faites l’essai sur Edikka. Retrouvez ici les résultats, la méthode et le code pour reproduire chaque expérience.', 'Try each experiment on Edikka. Find the results, method and source code here to run it yourself.')}</p>
+          <h1>${t(`${count} expériences.<br><em>Code et méthodes.</em>`,`${count} experiments.<br><em>Code and methods.</em>`)}</h1>
+          <p>${t('Choisissez une expérience. Ouvrez les preuves pour consulter le protocole et les résultats, ou le dépôt pour reproduire le test. L’essai se déroule sur Edikka.', 'Choose an experiment. Open the evidence for the protocol and results, or the repository to reproduce the test. Try the interactive version on Edikka.')}</p>
         </div>
         <div class="vessel" aria-hidden="true">${flask}</div>
       </div>
