@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- Edikka · asset/svg/sprite.svg -->
+<symbol viewBox="0 0 24 24" id="icon-arrow-short-up-right">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M8 6h10v10"></path>
+        </symbol>
+<symbol viewBox="0 0 24 24" id="arrow-long-right">
+        <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+            d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"></path>
+    </symbol>
+<symbol viewBox="0 0 512 512" id="arrow-long-bottom">
+        <!-- Icon from CoreUI Free by creativeLabs Łukasz Holeczek - https://creativecommons.org/licenses/by/4.0/ -->
+        <path fill="currentColor"
+            d="m367.997 338.75l-95.998 95.997V17.503h-32v417.242l-95.996-95.995l-22.627 22.627L256 496l134.624-134.623z">
+        </path>
+    </symbol>
+<symbol viewBox="0 0 512 512" id="arrow-long-top">
+            <use href="#arrow-long-bottom" transform="rotate(180 256 256)"></use>
+        </symbol>
+</svg>

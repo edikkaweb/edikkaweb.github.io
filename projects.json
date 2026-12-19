@@ -1,155 +1,358 @@
 [
   {
-    "slug": "html-aria-agent-demo",
-    "category": {
-      "fr": "HTML & ARIA",
-      "en": "HTML & ARIA"
+    "id": "actions",
+    "label": {
+      "fr": "Vérifier l’effet d’un clic",
+      "en": "Test an interaction"
     },
-    "title": {
-      "fr": "Même apparence. Trois réalités.",
-      "en": "Same appearance. Three realities."
-    },
-    "description": {
-      "fr": "Comparez trois commandes et essayez-les au clavier. Que change le choix de l’élément HTML ?",
-      "en": "Compare three controls and try them with a keyboard. What changes when you choose a different HTML element?"
-    },
-    "instrument": "professional-website-accessibility-foundation"
+    "projects": [
+      {
+        "id": "accessible-form",
+        "slug": "accessible-form-demo",
+        "topic": {
+          "fr": "Formulaire",
+          "en": "Form submission"
+        },
+        "question": {
+          "fr": "Pas de confirmation. Faut‑il renvoyer le formulaire ?",
+          "en": "No confirmation. Should you submit the form again?"
+        },
+        "task": {
+          "fr": "Consultez le suivi de Sam et de Lou avant de décider qui doit recommencer.",
+          "en": "Check both requests to see whether Sam or Lou needs to try again."
+        },
+        "exercise": {
+          "fr": "https://www.edikka.com/bibliotheque/reception-formulaire#experiment",
+          "en": "https://www.edikka.com/en/library/form-receipt#experiment"
+        }
+      },
+      {
+        "id": "eaa",
+        "slug": "accessible-checkout-eaa",
+        "topic": {
+          "fr": "Paiement accessible",
+          "en": "Accessible checkout"
+        },
+        "question": {
+          "fr": "Aucun reçu après le clic sur « Payer ». Faut‑il réessayer ?",
+          "en": "You clicked “Pay” but got no receipt. Should you try again?"
+        },
+        "task": {
+          "fr": "Vérifiez si les paiements fictifs de Camille et d’Alex ont abouti.",
+          "en": "Check whether Camille’s and Alex’s simulated payments went through."
+        },
+        "exercise": {
+          "fr": "https://www.edikka.com/bibliotheque/paiement-accessible-eaa#experiment",
+          "en": "https://www.edikka.com/en/library/accessible-checkout-eaa#experiment"
+        }
+      },
+      {
+        "id": "frontend",
+        "slug": "booking-race-lab",
+        "topic": {
+          "fr": "Front-end et back-end",
+          "en": "Front end and back end"
+        },
+        "question": {
+          "fr": "Léa clique avant Sam. Qui obtient la dernière place ?",
+          "en": "Léa clicks before Sam. Who gets the last seat?"
+        },
+        "task": {
+          "fr": "Modifiez les délais des deux demandes et observez ce que le serveur enregistre.",
+          "en": "Change how long each request takes to arrive and see what the server saves."
+        },
+        "exercise": {
+          "fr": "https://www.edikka.com/bibliotheque/front-end-et-back-end#experiment",
+          "en": "https://www.edikka.com/en/library/front-end-and-back-end#experiment"
+        }
+      },
+      {
+        "id": "consent-task",
+        "slug": "consent-task-lab",
+        "topic": {
+          "fr": "Consentement et filtres",
+          "en": "Consent and filters"
+        },
+        "question": {
+          "fr": "Le filtre réagit. Où sont les chaussures ?",
+          "en": "The filter responds. Where are the shoes?"
+        },
+        "task": {
+          "fr": "Acceptez l’offre facultative, puis comparez les deux filtres quand l’offre ne répond plus.",
+          "en": "Accept the optional offer, then compare both filters when the offer fails to load."
+        },
+        "exercise": {
+          "fr": "https://www.edikka.com/bibliotheque/consentement-et-filtrage#experiment",
+          "en": "https://www.edikka.com/en/library/consent-and-filtering#experiment"
+        }
+      }
+    ]
   },
   {
-    "slug": "accessible-form-demo",
-    "category": {
-      "fr": "Formulaire & réception",
-      "en": "Forms & receipt"
+    "id": "access",
+    "label": {
+      "fr": "Repérer les obstacles",
+      "en": "Spot barriers"
     },
-    "title": {
-      "fr": "« Message envoyé ». Vraiment reçu ?",
-      "en": "“Message sent”. Actually received?"
-    },
-    "description": {
-      "fr": "Corrigez une erreur, reprenez après un refus et vérifiez une réception incertaine sans créer de doublon.",
-      "en": "Correct an error, recover after a refusal and check uncertain receipt without creating a duplicate."
-    },
-    "instrument": "ux-writing-protocol"
+    "projects": [
+      {
+        "id": "html-aria",
+        "slug": "html-aria-agent-demo",
+        "topic": {
+          "fr": "HTML et ARIA",
+          "en": "HTML and ARIA"
+        },
+        "question": {
+          "fr": "Trois boutons. Combien peut-on atteindre avec Tab ?",
+          "en": "Three buttons. How many can you reach with Tab?"
+        },
+        "task": {
+          "fr": "Comptez les arrêts au clavier avant et après correction, ou suivez la démonstration.",
+          "en": "Count keyboard stops before and after the fix, or follow the walkthrough."
+        },
+        "exercise": {
+          "fr": "https://www.edikka.com/bibliotheque/boutons-html-aria#experiment",
+          "en": "https://www.edikka.com/en/library/html-aria-buttons#experiment"
+        }
+      },
+      {
+        "id": "wcag",
+        "slug": "wcag-target-spacing",
+        "topic": {
+          "fr": "WCAG 2.2 · Cibles",
+          "en": "WCAG 2.2 · Target size"
+        },
+        "question": {
+          "fr": "Deux boutons de 16 px. Un écart de 7 px suffit‑il ?",
+          "en": "Two 16 px buttons. Is a 7 px gap enough?"
+        },
+        "task": {
+          "fr": "Réglez l’écart entre les boutons et observez les deux cercles de contrôle.",
+          "en": "Adjust the gap between the buttons and see where the two test circles overlap."
+        },
+        "exercise": {
+          "fr": "https://www.edikka.com/bibliotheque/espacement-des-cibles-wcag#experiment",
+          "en": "https://www.edikka.com/en/library/wcag-target-spacing#experiment"
+        }
+      },
+      {
+        "id": "image-stability",
+        "slug": "image-layout-stability-demo",
+        "topic": {
+          "fr": "Stabilité visuelle",
+          "en": "Layout stability"
+        },
+        "question": {
+          "fr": "Pourquoi le texte saute-t-il quand une image arrive ?",
+          "en": "Why does text jump when an image loads?"
+        },
+        "task": {
+          "fr": "Chargez la même image avec et sans espace réservé, puis comparez le déplacement du texte.",
+          "en": "Load the same image with and without reserved space and compare how far the text moves."
+        },
+        "exercise": {
+          "fr": "https://www.edikka.com/bibliotheque/stabilite-des-images#experiment",
+          "en": "https://www.edikka.com/en/library/image-layout-stability#experiment"
+        }
+      },
+      {
+        "id": "video",
+        "slug": "video-accessibility-lab",
+        "topic": {
+          "fr": "Accessibilité vidéo",
+          "en": "Video accessibility"
+        },
+        "question": {
+          "fr": "Une seconde suffit-elle pour lire 22 caractères ?",
+          "en": "Can you read 22 characters in one second?"
+        },
+        "task": {
+          "fr": "Lisez le même sous-titre à deux vitesses et comparez le nombre de caractères par seconde.",
+          "en": "Read the same caption at two speeds and compare the number of characters per second."
+        },
+        "exercise": {
+          "fr": "https://www.edikka.com/bibliotheque/accessibilite-video-rgaa#sous-titres",
+          "en": "https://www.edikka.com/en/library/video-accessibility-rgaa#sous-titres"
+        }
+      }
+    ]
   },
   {
-    "slug": "semantic-html-extraction-demo",
-    "category": {
-      "fr": "HTML sémantique",
-      "en": "Semantic HTML"
+    "id": "search",
+    "label": {
+      "fr": "Préparer une refonte",
+      "en": "Plan a redesign"
     },
-    "title": {
-      "fr": "Ce que les outils conservent.",
-      "en": "What tools preserve."
-    },
-    "description": {
-      "fr": "Explorez les sorties archivées de sept outils. Retrouvez le texte source derrière chaque comparaison.",
-      "en": "Explore archived outputs from seven tools. Trace each comparison back to its source text."
-    },
-    "instrument": "semantic-html-extraction"
+    "projects": [
+      {
+        "id": "seo-migration",
+        "slug": "seo-migration-review-demo",
+        "topic": {
+          "fr": "Migration SEO",
+          "en": "SEO migration"
+        },
+        "question": {
+          "fr": "Zéro boucle de redirection. Peut-on migrer le site ?",
+          "en": "No redirect loops. Is the site ready to migrate?"
+        },
+        "task": {
+          "fr": "Comparez le plan de redirections aux anciennes URL et mesurez la part des clics en jeu.",
+          "en": "Match the redirect plan against the old URLs and find the share of clicks at stake."
+        },
+        "exercise": {
+          "fr": "https://www.edikka.com/bibliotheque/controle-migration-seo#experiment",
+          "en": "https://www.edikka.com/en/library/seo-migration-review#experiment"
+        }
+      },
+      {
+        "id": "seo-architecture",
+        "slug": "seo-architecture-demo",
+        "topic": {
+          "fr": "Maillage interne",
+          "en": "Internal links"
+        },
+        "question": {
+          "fr": "Deux chemins vers une page. Que change un lien en moins ?",
+          "en": "Two paths to a page. What happens if you remove one link?"
+        },
+        "task": {
+          "fr": "Retirez un lien du plan du site et recomptez les étapes pour atteindre la page.",
+          "en": "Remove a link from the site map and count how many steps it now takes to reach the page."
+        },
+        "exercise": {
+          "fr": "https://www.edikka.com/bibliotheque/chemins-de-maillage#experiment",
+          "en": "https://www.edikka.com/en/library/internal-link-paths#experiment"
+        }
+      },
+      {
+        "id": "robots-policy-review",
+        "slug": "robots-policy-review-demo",
+        "topic": {
+          "fr": "robots.txt",
+          "en": "robots.txt"
+        },
+        "question": {
+          "fr": "Vous bloquez le blog pour GPTBot. Et les PDF ?",
+          "en": "You block GPTBot from the blog. What about the PDFs?"
+        },
+        "task": {
+          "fr": "Comparez deux fichiers robots.txt et retrouvez la règle qui décide de chaque accès.",
+          "en": "Compare two robots.txt files and find the rule that determines access to each path."
+        },
+        "exercise": {
+          "fr": "https://www.edikka.com/bibliotheque/comparaison-robots-txt#experiment",
+          "en": "https://www.edikka.com/en/library/robots-txt-comparison#experiment"
+        }
+      },
+      {
+        "id": "jsonld-concordance",
+        "slug": "jsonld-content-consistency-demo",
+        "topic": {
+          "fr": "JSON-LD",
+          "en": "JSON-LD"
+        },
+        "question": {
+          "fr": "Votre page a changé. Votre JSON-LD aussi ?",
+          "en": "Your page changed. Did your JSON-LD?"
+        },
+        "task": {
+          "fr": "Comparez la date visible et celle du balisage au journal de rédaction.",
+          "en": "Check the visible date and the date in the markup against the editorial log."
+        },
+        "exercise": {
+          "fr": "https://www.edikka.com/bibliotheque/concordance-json-ld#experiment",
+          "en": "https://www.edikka.com/en/library/json-ld-consistency#experiment"
+        }
+      }
+    ]
   },
   {
-    "slug": "image-layout-stability-demo",
-    "category": {
-      "fr": "Images & stabilité",
-      "en": "Images & stability"
+    "id": "sources",
+    "label": {
+      "fr": "Vérifier une réponse IA",
+      "en": "Check an AI answer"
     },
-    "title": {
-      "fr": "Une image arrive. Tout bouge ?",
-      "en": "An image arrives. Does everything move?"
-    },
-    "description": {
-      "fr": "Lancez deux scènes identiques, avec et sans espace réservé, puis consultez les mesures de laboratoire.",
-      "en": "Run two identical scenes, with and without reserved space, then inspect the laboratory measurements."
-    },
-    "instrument": "web-image-audit-grid"
-  },
-  {
-    "slug": "metadata-review-demo",
-    "category": {
-      "fr": "Revue éditoriale",
-      "en": "Editorial review"
-    },
-    "title": {
-      "fr": "Peut-on publier ce titre ?",
-      "en": "Can we publish this title?"
-    },
-    "description": {
-      "fr": "Confrontez une proposition à ses sources. Corrigez une promesse et examinez ce qui reste à valider.",
-      "en": "Check a proposal against its sources. Correct a claim and examine what still needs review."
-    },
-    "instrument": "metadata-review-kit"
-  },
-  {
-    "slug": "seo-architecture-demo",
-    "category": {
-      "fr": "Maillage interne",
-      "en": "Internal linking"
-    },
-    "title": {
-      "fr": "Quels chemins vers vos pages clés ?",
-      "en": "Which paths lead to your key pages?"
-    },
-    "description": {
-      "fr": "Explorez un graphe archivé et testez une hypothèse réversible. Chaque relation garde sa preuve.",
-      "en": "Explore an archived graph and test a reversible hypothesis. Every relation keeps its evidence."
-    },
-    "instrument": "architecture-seo-decision-matrix"
-  },
-  {
-    "slug": "seo-migration-review-demo",
-    "category": {
-      "fr": "Migration SEO",
-      "en": "SEO migration"
-    },
-    "title": {
-      "fr": "14 URL oubliées. 31 % des clics.",
-      "en": "14 missing URLs. 31% of the clicks."
-    },
-    "description": {
-      "fr": "Rapprochez un plan fictif de son inventaire, examinez les décisions manquantes, puis comparez vos CSV dans votre navigateur. Aucun crawl ni trafic prédit.",
-      "en": "Compare a fictional plan with its inventory, inspect missing decisions, then review your CSV files in your browser. French interface; no crawl or traffic forecast."
-    },
-    "demo_languages": [
-      "fr"
-    ],
-    "method": "TESTING.md"
-  },
-  {
-    "slug": "jsonld-content-consistency-demo",
-    "category": {
-      "fr": "Contenu & JSON-LD",
-      "en": "Content & JSON-LD"
-    },
-    "title": {
-      "fr": "Votre page a changé. Votre JSON-LD aussi ?",
-      "en": "Your page changed. Did your JSON-LD?"
-    },
-    "description": {
-      "fr": "Comparez deux gabarits dans huit scénarios fictifs, puis contrôlez vos fichiers HTML localement. Profils réutilisables et preuves par champ. La concordance ne certifie pas la vérité.",
-      "en": "Compare two templates across eight fictional scenarios, then review your HTML files locally. Reusable profiles and evidence for each field. French interface; agreement does not certify truth."
-    },
-    "demo_languages": [
-      "fr"
-    ],
-    "method": "METHOD.md"
-  },
-  {
-    "slug": "robots-policy-review-demo",
-    "category": {
-      "fr": "Règles & intention",
-      "en": "Rules & declared intent"
-    },
-    "title": {
-      "fr": "Une restriction ajoutée. Un accès rouvert.",
-      "en": "A new restriction. An unintended opening."
-    },
-    "description": {
-      "fr": "Un groupe GPTBot peut rouvrir un chemin exclu par le groupe général. Comparez deux fichiers à vos attentes, suivez les lignes décisives et exportez les preuves. Six scénarios synthétiques, analyse locale.",
-      "en": "A GPTBot group can reopen a path excluded by the wildcard group. Compare two files against your expectations, inspect decisive lines and export evidence. Six synthetic scenarios, local analysis. French interface."
-    },
-    "demo_languages": [
-      "fr"
-    ],
-    "method": "METHOD.md"
+    "projects": [
+      {
+        "id": "semantic-html",
+        "slug": "semantic-html-extraction-demo",
+        "topic": {
+          "fr": "HTML sémantique",
+          "en": "Semantic HTML"
+        },
+        "question": {
+          "fr": "Readability conserve les 42 %. Et la réserve ?",
+          "en": "The Readability extractor keeps the 42% figure. What about the caveat?"
+        },
+        "task": {
+          "fr": "Comparez le texte extrait à la page d’origine et cherchez la phrase qui limite la portée du résultat.",
+          "en": "Compare the extracted text with the original page. Find the sentence that limits what the result means."
+        },
+        "exercise": {
+          "fr": "https://www.edikka.com/bibliotheque/extraction-html-semantique#experiment",
+          "en": "https://www.edikka.com/en/library/semantic-html-experiment#experiment"
+        }
+      },
+      {
+        "id": "rag",
+        "slug": "rag-source-validity",
+        "topic": {
+          "fr": "Sources et dates du RAG",
+          "en": "RAG and source dates"
+        },
+        "question": {
+          "fr": "L’IA annonce 90 € et 120 €. Qui paie quoi ?",
+          "en": "The AI quotes €90 and €120. Who pays what?"
+        },
+        "task": {
+          "fr": "Vérifiez la date de chaque contrat, puis comparez les réponses obtenues avec et sans dates de validité.",
+          "en": "Check the contract dates, then compare answers with and without effective dates."
+        },
+        "exercise": {
+          "fr": "https://www.edikka.com/bibliotheque/validite-des-sources-rag#experiment",
+          "en": "https://www.edikka.com/en/library/rag-source-validity#experiment"
+        }
+      },
+      {
+        "id": "citation",
+        "slug": "citation-fidelity-lab",
+        "topic": {
+          "fr": "Fidélité des citations",
+          "en": "Citation fidelity"
+        },
+        "question": {
+          "fr": "Cette fourchette de prix couvre-t-elle un site bilingue ?",
+          "en": "Does this price range cover a bilingual website?"
+        },
+        "task": {
+          "fr": "Replacez l’extrait dans son contexte et vérifiez ce que le tarif inclut.",
+          "en": "Read the excerpt in context and check what the price includes."
+        },
+        "exercise": {
+          "fr": "https://www.edikka.com/bibliotheque/fidelite-des-citations#experiment",
+          "en": "https://www.edikka.com/en/library/citation-fidelity#experiment"
+        }
+      },
+      {
+        "id": "metadata-review",
+        "slug": "metadata-review-demo",
+        "topic": {
+          "fr": "Relecture éditoriale",
+          "en": "Editorial review"
+        },
+        "question": {
+          "fr": "Peut-on publier ce titre proposé par l’IA ?",
+          "en": "Can you publish this AI-generated title?"
+        },
+        "task": {
+          "fr": "Vérifiez le prix et le délai à la source avant d’approuver ou de corriger le titre.",
+          "en": "Check the price and turnaround time against the source before approving or editing the title."
+        },
+        "exercise": {
+          "fr": "https://www.edikka.com/bibliotheque/validation-des-titres#experiment",
+          "en": "https://www.edikka.com/en/library/title-review#experiment"
+        }
+      }
+    ]
   }
 ]
